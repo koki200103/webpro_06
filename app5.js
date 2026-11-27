@@ -23,9 +23,19 @@ let station2 = [
   { id:7, code:"JE18", name:"蘇我駅", change:"内房線，外房線", passengers:31328, distance:43.0 },
 ];
 
-let nikke ={
-  {name:""}
-};
+let nikke =[
+  {name:"ラピ", troop:"カウンターズ", tipe:"灼熱", weapon:"サブマシンガン", barst:3, rare:SR },
+  {name:"アニス", troop:"カウンターズ", tipe:"鉄鋼", weapon:"ロケットランチャー", barst:2, rare:SR },
+  {name:"ネオン", troop:"カウンターズ", tipe:"水冷", weapon:"ショットガン", barst:1, rare:SR },
+  {name:"エマ", troop:"アブソルート", tipe:"灼熱", weapon:"マシンガン", barst:1, rare:SSR },
+  {name:"ウンファ", troop:"アブソルート", tipe:"灼熱", weapon:"スナイパーライフル", barst:2, rare:SSR },
+  {name:"ベスティー", troop:"アブソルート", tipe:"水冷", weapon:"ロケットランチャー", barst:3, rare:SSR },
+  {name:"ラプラス", troop:"メティス", tipe:"鉄鋼", weapon:"マシンガン", barst:3, rare:SSR },
+  {name:"マクスウェル", troop:"メティス", tipe:"鉄鋼", weapon:"マシンガン", barst:3, rare:SSR },
+  {name:"ドレイク", troop:"メティス", tipe:"鉄鋼", weapon:"マシンガン", barst:3, rare:SSR },
+  {name:"ラプラス", troop:"メティス", tipe:"鉄鋼", weapon:"マシンガン", barst:3, rare:SSR },
+  
+]
 
 app.get("/keiyo", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
