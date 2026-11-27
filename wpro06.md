@@ -10,9 +10,21 @@ stateDiagram-v2
 ```
 ```mermaid
 stateDiagram-v2
-    [*] --> /public/keiyo_add.html
-    /public/keiyo_add.html --> /keiyo_add
-    /keiyo_add --> /view/keiyo.ejsによる一覧表示
+    [*] --> 一覧 : /keiyo2
+
+    一覧 --> 詳細表示 : /keiyo2/:number
+    詳細表示 --> 一覧
+
+    詳細表示 --> 編集 : /keiyo2/edit/:number
+    編集 --> 一覧
+    編集 --> 更新処理 : /keiyo2/update/:number
+    更新処理 --> 一覧
+
+    一覧 --> 新規登録 : /keiyo2/create
+    新規登録 --> 一覧
+    新規登録 --> 新規登録処理 : post /keiyo2
+    新規登録処理 --> 一覧
+    削除処理 --> 一覧 : /keiyo2/delete/:number
 ```
 
 #### (1)のパラメータ
