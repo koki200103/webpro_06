@@ -14,6 +14,7 @@ stateDiagram-v2
 
     一覧 --> 詳細表示 : /keiyo2/:number
     詳細表示 --> 一覧
+    詳細表示 --> 削除処理
 
     詳細表示 --> 編集 : /keiyo2/edit/:number
     編集 --> 一覧
