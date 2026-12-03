@@ -32,18 +32,58 @@ stateDiagram-v2
 stateDiagram-v2
     [*] --> 一覧 : /nikke/characters
 
-    一覧 --> 詳細表示 : /nikke/:number
+    一覧 --> 詳細表示 : /nikke/characters/:number
     詳細表示 --> 一覧
-    詳細表示 --> 削除処理 : /nikke/delete/:number
+    詳細表示 --> 削除処理 : /nikke/characters/delete/:number
 
-    詳細表示 --> 編集 : /nikke/edit/:number
+    詳細表示 --> 編集 : /nikke/characters/edit/:number
     編集 --> 一覧
-    編集 --> 更新処理 : /nikke/update/:number
+    編集 --> 更新処理 : /nikke/characters/update/:number
     更新処理 --> 一覧
 
-    一覧 --> 新規登録 : /nikke/create
+    一覧 --> 新規登録 : /nikke/characters/create
     新規登録 --> 一覧
-    新規登録 --> 新規登録処理 : post /nikke
+    新規登録 --> 新規登録処理 : post /nikke/characters
+    新規登録処理 --> 一覧
+    削除処理 --> 一覧
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> 一覧 : /nikke/bgm
+
+    一覧 --> 詳細表示 : /nikke/bgm/:number
+    詳細表示 --> 一覧
+    詳細表示 --> 削除処理 : /nikke/bgm/delete/:number
+
+    詳細表示 --> 編集 : /nikke/bgm/edit/:number
+    編集 --> 一覧
+    編集 --> 更新処理 : /nikke/bgm/update/:number
+    更新処理 --> 一覧
+
+    一覧 --> 新規登録 : /nikke/bgm/create
+    新規登録 --> 一覧
+    新規登録 --> 新規登録処理 : post /nikke/bgm
+    新規登録処理 --> 一覧
+    削除処理 --> 一覧
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> 一覧 : /nikke/events
+
+    一覧 --> 詳細表示 : /nikke/events/:number
+    詳細表示 --> 一覧
+    詳細表示 --> 削除処理 : /nikke/events/delete/:number
+
+    詳細表示 --> 編集 : /nikke/events/edit/:number
+    編集 --> 一覧
+    編集 --> 更新処理 : /nikke/events/update/:number
+    更新処理 --> 一覧
+
+    一覧 --> 新規登録 : /nikke/events/create
+    新規登録 --> 一覧
+    新規登録 --> 新規登録処理 : post /nikke/events
     新規登録処理 --> 一覧
     削除処理 --> 一覧
 ```
