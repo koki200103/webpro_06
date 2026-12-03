@@ -14,7 +14,7 @@ stateDiagram-v2
 
     一覧 --> 詳細表示 : /keiyo2/:number
     詳細表示 --> 一覧
-    詳細表示 --> 削除処理
+    詳細表示 --> 削除処理 : /keiyo2/delete/:number
 
     詳細表示 --> 編集 : /keiyo2/edit/:number
     編集 --> 一覧
@@ -25,7 +25,27 @@ stateDiagram-v2
     新規登録 --> 一覧
     新規登録 --> 新規登録処理 : post /keiyo2
     新規登録処理 --> 一覧
-    削除処理 --> 一覧 : /keiyo2/delete/:number
+    削除処理 --> 一覧
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> 一覧 : /nikke/characters
+
+    一覧 --> 詳細表示 : /nikke/:number
+    詳細表示 --> 一覧
+    詳細表示 --> 削除処理 : /nikke/delete/:number
+
+    詳細表示 --> 編集 : /nikke/edit/:number
+    編集 --> 一覧
+    編集 --> 更新処理 : /nikke/update/:number
+    更新処理 --> 一覧
+
+    一覧 --> 新規登録 : /nikke/create
+    新規登録 --> 一覧
+    新規登録 --> 新規登録処理 : post /nikke
+    新規登録処理 --> 一覧
+    削除処理 --> 一覧
 ```
 
 #### (1)のパラメータ
