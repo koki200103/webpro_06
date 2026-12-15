@@ -32,7 +32,7 @@ stateDiagram-v2
 -|-|-|-
 name| 文字列| キャラクター名| ラピ
 troop | 文字列 | 所属部隊 | カウンターズ
-element | 文字列 | 属性(灼熱/水冷/電撃/風圧/鉄甲) | 灼熱
+type | 文字列 | 属性(灼熱/水冷/電撃/風圧/鉄甲) | 灼熱
 weapon | 文字列 | 使用武器 | サブマシンガン
 burst | 数値 | バーストの段階(1〜3) | 3
 rare | 文字列 | レア度(R / SR / SSR) | SR
@@ -60,13 +60,33 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 - 一覧に表示する項目:キャラクター名, 属性, バーストの段階
 
 ### 新規登録フォーム `GET /nikke/characters/create`
+- 入力:なし
+- 処理:登録フォーム(静的HTML)へリダイレクトする
+- 出力:`public/nikke_characters_new.html`
+- フォームの項目:【name, troop, type, weapon, burst, rare】
+- 送信先:`POST /nikke/characters`
 
 ### 新規登録処理 `POST /nikke/characters`
+- 入力:フォームの値(`req.body`)に，name, troop, type, weapon, burst, rare
+- 処理:フォームの値から1件分のデータを作り，配列の末尾に追加する
+- 出力:`/nikke/characters`(一覧)へリダイレクトする
 
 ### 詳細表示 `GET /nikke/characters/:number`
+- 入力:パスパラメータ `number`(配列の添字)
+- 処理:`characters[number]` を取り出す
+- 出力:`nikke_characters_detail.ejs` に `id` と `data` を渡して表示する
 
 ### 編集フォーム `GET /nikke/characters/edit/:number`
+- 入力:パスパラメータ `number`
+- 処理:`characters[number]` を取り出す
+- 出力:`nikke_characters_edit.ejs` に現在の値を入れたフォームを表示する
 
 ### 更新処理 `POST /nikke/characters/update/:number`
+- 入力:パスパラメータ `number`，フォームの値(`req.body`)
+- 処理:`characters[number]` の各項目を，フォームの値で上書きする
+- 出力:`/nikke/characters`(一覧)へリダイレクトする
 
 ### 削除処理 `GET /nikke/characters/delete/:number`
+- 入力:パスパラメータ `number`
+- 処理:`characters.splice(number, 1)` で配列から取り除く
+- 出力:`/nikke/characters`(一覧)へリダイレクトする
