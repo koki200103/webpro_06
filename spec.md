@@ -2,7 +2,7 @@
 
 ## 概要
 
-##　ページ遷移図
+## ページ遷移図
 
 ```mermaid
 stateDiagram-v2
@@ -12,10 +12,10 @@ stateDiagram-v2
     詳細表示 --> 一覧
     詳細表示 --> 削除処理 : /nikke/characters/delete/:number
 
-    詳細表示 --> 編集 : /nikke/characters/edit/:number
-    編集 --> 一覧
-    編集 --> 更新処理 : /nikke/characters/update/:number
-    更新処理 --> 一覧
+    詳細表示 --> 編集画面 : /nikke/characters/edit/:number
+    編集画面 --> 詳細表示
+    編集画面 --> 更新処理 : /nikke/characters/update/:number
+    更新処理 --> 詳細表示
 
     一覧 --> 新規登録 : /nikke/characters/create
     新規登録 --> 一覧
@@ -48,7 +48,7 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 新規登録処理 | POST | `/nikke/characters` | 一覧へ移動
 詳細表示 | GET | `/nikke/characters/:number` | 詳細ページ(`nikke_characters_detail.ejs`)
 編集フォーム | GET | `/nikke/characters/edit/:number` | 編集ページ(`nikke_characters_edit.ejs`)
-更新処理 | POST | `/nikke/characters/update/:number` | 一覧へ移動
+更新処理 | POST | `/nikke/characters/update/:number` | 詳細ページへ移動(`nikke_characters_detail.ejs`)
 削除処理 | GET | `/nikke/characters/delete/:number` | 一覧へ移動
 
 ## リソース名ごとの機能の詳細
@@ -63,7 +63,7 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 - 入力:なし
 - 処理:登録フォーム(静的HTML)へリダイレクトする
 - 出力:`public/nikke_characters_new.html`
-- フォームの項目:【name, troop, type, weapon, burst, rare】
+- フォームの項目:name, troop, type, weapon, burst, rare
 - 送信先:`POST /nikke/characters`
 
 ### 新規登録処理 `POST /nikke/characters`
@@ -84,7 +84,7 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 ### 更新処理 `POST /nikke/characters/update/:number`
 - 入力:パスパラメータ `number`，フォームの値(`req.body`)
 - 処理:`characters[number]` の各項目を，フォームの値で上書きする
-- 出力:`/nikke/characters`(一覧)へリダイレクトする
+- 出力:`/nikke/characters/:number`(詳細)へリダイレクトする
 
 ### 削除処理 `GET /nikke/characters/delete/:number`
 - 入力:パスパラメータ `number`
