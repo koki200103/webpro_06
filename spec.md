@@ -1,31 +1,8 @@
-# 開発者向け仕様書(characters)(仮)
-
-## 概要
-
-## ページ遷移図
-
-```mermaid
-stateDiagram-v2
-    [*] --> 一覧 : /nikke/characters
-
-    一覧 --> 詳細表示 : /nikke/characters/:number
-    詳細表示 --> 一覧
-    詳細表示 --> 削除処理 : /nikke/characters/delete/:number
-
-    詳細表示 --> 編集画面 : /nikke/characters/edit/:number
-    編集画面 --> 詳細表示
-    編集画面 --> 更新処理 : /nikke/characters/update/:number
-    更新処理 --> 詳細表示
-
-    一覧 --> 新規登録 : /nikke/characters/create
-    新規登録 --> 一覧
-    新規登録 --> 新規登録処理 : post /nikke/characters
-    新規登録処理 --> 一覧
-    削除処理 --> 一覧
-```
+# NIKKE キャラクター紹介システム 開発者向け仕様書
 
 ## データ構造
 
+データは配列 `characters` に保持し，1要素が1人のキャラクターを表す．
 データ構造の詳細は以下の表に示す．
 
 項目名 | 型 | 内容 | 例 
@@ -37,7 +14,27 @@ weapon | 文字列 | 使用武器 | サブマシンガン
 burst | 数値 | バーストの段階(1〜3) | 3
 rare | 文字列 | レア度(R / SR / SSR) | SR
 
-## リソース名と機能の一覧
+## ページ遷移
+
+### 遷移図
+
+```mermaid
+stateDiagram-v2
+    [*] --> 一覧表示
+    一覧表示 --> 詳細表示: キャラクター名からリンク
+    詳細表示 --> 編集画面: 編集ボタン
+    編集画面 --> 更新処理: 更新ボタン
+    更新処理 --> 詳細表示
+    一覧表示 --> 新規登録画面: 追加ボタン
+    新規登録画面 --> 新規登録処理: 登録ボタン
+    新規登録処理 --> 一覧表示
+    詳細表示 --> 削除処理: 削除ボタン
+    削除処理 --> 一覧表示
+```
+
+「更新処理」「新規登録処理」「削除処理」は，画面を持たない処理である．処理が終わると，自動で別のページへ移動する．
+
+### リソース名と機能の一覧
  
 リソース名は `/nikke/characters` を基本にしている．
  
@@ -54,8 +51,8 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 ### 追加・削除・編集後に表示する内容
  
 - 追加後:一覧ページ．追加したキャラクターは一覧の末尾に表示される．
-- 更新後:詳細ページ．更新した内容がすぐ確認できる
-- 削除後:一覧ページ．削除したキャラクターが一覧から消える
+- 更新後:詳細ページ．更新した内容がすぐ確認できる．
+- 削除後:一覧ページ．削除したキャラクターが一覧から消える．
 
 ## リソース名ごとの機能の詳細
 
@@ -63,7 +60,7 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 - 入力:なし
 - 処理:配列 `characters` の全要素を取り出す
 - 出力:`nikke_characters.ejs` に `data`(配列)を渡して表示する
-- 一覧に表示する項目:キャラクター名, 属性, バーストの段階
+- 一覧に表示する項目:キャラクター名，属性，バーストの段階
 
 ### 新規登録フォーム `GET /nikke/characters/create`
 - 入力:なし
@@ -80,12 +77,12 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 ### 詳細表示 `GET /nikke/characters/:number`
 - 入力:パスパラメータ `number`(配列の添字)
 - 処理:`characters[number]` を取り出す
-- 出力:`nikke_characters_detail.ejs` に `id` と `data` を渡して表示する
+- 出力:`nikke_characters_detail.ejs` に `number` と `data` を渡して表示する
 
 ### 編集フォーム `GET /nikke/characters/edit/:number`
 - 入力:パスパラメータ `number`
 - 処理:`characters[number]` を取り出す
-- 出力:`nikke_characters_edit.ejs` に現在の値を入れたフォームを表示する
+- 出力:`nikke_characters_edit.ejs` に `number` と `data` を渡し，現在の値を入れたフォームを表示する
 
 ### 更新処理 `POST /nikke/characters/update/:number`
 - 入力:パスパラメータ `number`，フォームの値(`req.body`)
