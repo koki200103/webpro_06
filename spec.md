@@ -45,7 +45,7 @@ stateDiagram-v2
 新規登録処理 | POST | `/nikke/characters` | 一覧へ移動
 詳細表示 | GET | `/nikke/characters/:number` | 詳細ページ(`nikke_characters_detail.ejs`)
 編集フォーム | GET | `/nikke/characters/edit/:number` | 編集ページ(`nikke_characters_edit.ejs`)
-更新処理 | POST | `/nikke/characters/update/:number` | 詳細ページへ移動(`nikke_characters_detail.ejs`)
+更新処理 | POST | `/nikke/characters/update/:number` | 詳細ページ(`nikke_characters_detail.ejs`)へ移動
 削除処理 | GET | `/nikke/characters/delete/:number` | 一覧へ移動
 
 ### 追加・削除・編集後に表示する内容
