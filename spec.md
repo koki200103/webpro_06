@@ -51,6 +51,12 @@ rare | 文字列 | レア度(R / SR / SSR) | SR
 更新処理 | POST | `/nikke/characters/update/:number` | 詳細ページへ移動(`nikke_characters_detail.ejs`)
 削除処理 | GET | `/nikke/characters/delete/:number` | 一覧へ移動
 
+### 追加・削除・編集後に表示する内容
+ 
+- 追加後:一覧ページ．追加したキャラクターは一覧の末尾に表示される．
+- 更新後:詳細ページ．更新した内容がすぐ確認できる
+- 削除後:一覧ページ．削除したキャラクターが一覧から消える
+
 ## リソース名ごとの機能の詳細
 
 ### 一覧表示 `GET /nikke/characters`
