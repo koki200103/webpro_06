@@ -1,7 +1,20 @@
-# NIKKE 限定イベント管理システム　　開発者向け仕様書
-## 概要
+# NIKKE 限定イベントストーリー管理システム　　開発者向け仕様書
 ## データ構造
+
+データは配列 `events` に保持し，1要素が1つのイベントを表す．
+データ構造の詳細は以下の表に示す．
+
+項目名 | 型 | 内容 | 例 
+-|-|-|-
+name| 文字列| イベント名| MARIA-n
+startdata | 文字列 | イベント開始日 | 2026-10-29
+enddata | 文字列 | イベント終了日 | 2026-11-19
+mainstory | 文字列 | メインストーリーとの時系列関係 | ０章直前
+character | 文字列 | 登場するメインキャラクター | マリアン
+time | 文字列 | 読み終わるのにかかる時間（オート操作で読んだ場合） | ４時間
+
 ## ページ遷移
+
 ### 遷移図
 
 ```mermaid
@@ -20,5 +33,23 @@ stateDiagram-v2
 
 「更新処理」「新規登録処理」「削除処理」は，画面を持たない処理である．処理が終わると，自動で別のページへ移動する．
 ### リソース名と機能の一覧
+
+リソース名は `/nikke/events` を基本にしている．
+ 
+機能 | メソッド | リソース名 | 処理後に表示するもの
+-|-|-|-
+一覧表示 | GET | `/nikke/events` | 一覧ページ(`nikke_events.ejs`)
+新規登録フォーム | GET | `/nikke/events/create` | 登録フォーム(`public/nikke_events_new.html`)へ移動
+新規登録処理 | POST | `/nikke/events` | 一覧へ移動
+詳細表示 | GET | `/nikke/events/:number` | 詳細ページ(`nikke_events_detail.ejs`)
+編集フォーム | GET | `/nikke/events/edit/:number` | 編集ページ(`nikke_events_edit.ejs`)
+更新処理 | POST | `/nikke/events/update/:number` | 詳細ページ(`nikke_events_detail.ejs`)へ移動
+削除処理 | GET | `/nikke/events/delete/:number` | 一覧へ移動
+
 ### 追加・更新・削除後に表示する内容
+
+- 追加後:一覧ページ．追加したイベントは一覧の末尾に表示される．
+- 更新後:詳細ページ．更新した内容がすぐ確認できる．
+- 削除後:一覧ページ．削除したイベントーが一覧から消える．
+
 ## リソース名ごとの機能の詳細
