@@ -53,3 +53,17 @@ stateDiagram-v2
 - 削除後:一覧ページ．削除したイベントーが一覧から消える．
 
 ## リソース名ごとの機能の詳細
+
+### 一覧表示 `GET /nikke/events`
+
+### 新規登録フォーム `GET /nikke/events/create`
+
+### 新規登録処理 `POST /nikke/events`
+
+### 詳細表示 `GET /nikke/events/:number`
+
+### 編集フォーム `GET /nikke/events/edit/:number`
+
+### 更新処理 `POST /nikke/events/update/:number`
+
+### 削除処理 `GET /nikke/events/delete/:number`

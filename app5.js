@@ -39,6 +39,10 @@ let characters =[
   {name:"ラプラス", troop:"メティス", type:"鉄鋼", weapon:"マシンガン", burst:3, rare:"SSR" },
 ];
 
+let events =[
+  {name:"MARIA-n", startdata:2026-10-29, enddata:2026-11-19, mainstory:"０章直前", characters:"マリアン", time:"４時間"}
+];
+
 app.get("/keiyo", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db1', { data: station });
