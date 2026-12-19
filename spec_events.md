@@ -57,15 +57,40 @@ stateDiagram-v2
 ## リソース名ごとの機能の詳細
 
 ### 一覧表示 `GET /nikke/events`
+- 入力:なし
+- 処理:配列 `events` の全要素を取り出す
+- 出力:`nikke_events.ejs` に `data`(配列)を渡して表示する
+- 一覧に表示する項目:イベント名，登場するメインキャラクター，閲覧状況
 
 ### 新規登録フォーム `GET /nikke/events/create`
+- 入力:なし
+- 処理:登録フォーム(静的HTML)へリダイレクトする
+- 出力:`public/nikke_events_new.html`
+- フォームの項目:name, startdate, enddate, mainstory, character, readstatus, readtime
+- 送信先:`POST /nikke/events`
 
 ### 新規登録処理 `POST /nikke/events`
+- 入力:フォームの値(`req.body`)に，name, startdate, enddate, mainstory, character, readstatus, readtime
+- 処理:フォームの値から1件分のデータを作り，配列の末尾に追加する
+- 出力:`/nikke/events`(一覧)へリダイレクトする
+
 
 ### 詳細表示 `GET /nikke/events/:number`
+- 入力:パスパラメータ `number`(配列の添字)
+- 処理:`events[number]` を取り出す
+- 出力:`nikke_events_detail.ejs` に `number` と `data` を渡して表示する
 
 ### 編集フォーム `GET /nikke/events/edit/:number`
+- 入力:パスパラメータ `number`
+- 処理:`events[number]` を取り出す
+- 出力:`nikke_events_edit.ejs` に `number` と `data` を渡し，現在の値を入れたフォームを表示する
 
 ### 更新処理 `POST /nikke/events/update/:number`
+- 入力:パスパラメータ `number`，フォームの値(`req.body`)
+- 処理:`events[number]` の各項目を，フォームの値で上書きする
+- 出力:`/nikke/events/:number`(詳細)へリダイレクトする
 
 ### 削除処理 `GET /nikke/events/delete/:number`
+- 入力:パスパラメータ `number`
+- 処理:`events.splice(number, 1)` で配列から取り除く
+- 出力:`/nikke/events`(一覧)へリダイレクトする
