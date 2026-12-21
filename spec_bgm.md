@@ -20,7 +20,7 @@ addeddate | 文字列 | 実装された時期(年月) | 2026-11
 ```mermaid
 stateDiagram-v2
     [*] --> 一覧表示
-    一覧表示 --> 詳細表示: キャラクター名からリンク
+    一覧表示 --> 詳細表示: BGM名からリンク
     詳細表示 --> 編集画面: 編集ボタン
     編集画面 --> 更新処理: 更新ボタン
     更新処理 --> 詳細表示
@@ -32,6 +32,25 @@ stateDiagram-v2
 ```
 
 「更新処理」「新規登録処理」「削除処理」は，画面を持たない処理である．処理が終わると，自動で別のページへ移動する．
+
 ### リソース名と機能の一覧
+
+リソース名は `/nikke/bgm` を基本にしている．
+ 
+機能 | メソッド | リソース名 | 処理後に表示するもの
+-|-|-|-
+一覧表示 | GET | `/nikke/bgm` | 一覧ページ(`nikke_bgm.ejs`)
+新規登録フォーム | GET | `/nikke/bgm/create` | 登録フォーム(`public/nikke_bgm_new.html`)へ移動
+新規登録処理 | POST | `/nikke/bgm` | 一覧へ移動
+詳細表示 | GET | `/nikke/bgm/:number` | 詳細ページ(`nikke_bgm_detail.ejs`)
+編集フォーム | GET | `/nikke/bgm/edit/:number` | 編集ページ(`nikke_bgm_edit.ejs`)
+更新処理 | POST | `/nikke/bgm/update/:number` | 詳細ページ(`nikke_bgm_detail.ejs`)へ移動
+削除処理 | GET | `/nikke/bgm/delete/:number` | 一覧へ移動
+
 ### 追加・更新・削除後に表示する内容
+
+- 追加後:一覧ページ．追加したBGMは一覧の末尾に表示される．
+- 更新後:詳細ページ．更新した内容がすぐ確認できる．
+- 削除後:一覧ページ．削除したBGMが一覧から消える
+
 ## リソース名ごとの機能の詳細

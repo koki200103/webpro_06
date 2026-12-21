@@ -43,6 +43,10 @@ let events =[
   {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"０章直前", character:"マリアン", time:"４時間"}
 ];
 
+let bgm =[
+  { name:"Call my name, Again", scene:"限定イベント「MARIA-n」中", composer:"Cosmograph", vocal:"あり", addeddate:"2026-11" },
+];
+
 app.get("/keiyo", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db1', { data: station });
