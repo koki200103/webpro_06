@@ -122,6 +122,27 @@ app.get("/nikke/characters/create", (req, res) => {
   res.redirect('/public/nikke_characters_new.html');
 });
 
+// Create
+app.post("/nikke/characters", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const name = req.body.name;
+  const troop = req.body.troop;
+  const type = req.body.type;
+  const weapon = req.body.weapon;
+  const burst = req.body.burst;
+  const rare = req.body.rare;
+  characters.push( { name: name, troop: troop, type: type, weapon: weapon, burst: burst, rare: rare } );
+  console.log( characters );
+  res.redirect('/nikke/characters');
+});
+
+app.get("/nikke/characters/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = characters[ number ];
+  res.render('keiyo2_detail', {number: number, data: detail} );
+});
+
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });
