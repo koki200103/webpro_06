@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <form action="/nikke/characters" method="POST">
+        <input type="text" name="name" required>
+        <label for="name">キャラクター名:</label><br>
+        <input type="text" name="troop" required>
+        <label for="troop">所属部隊:</label><br>
+        <input type="text" name="type">
+        <label for="type">属性:</label><br>
+        <input type="text" name="weapon" required>
+        <label for="weapon">使用武器:</label><br>
+        <input type="text" name="burst" required>
+        <label for="burst">バーストの段階:</label><br>
+        <input type="text" name="rare" required>
+        <label for="rare">レア度:</label><br>
+        <input type="submit" values="登録">
+    </form>
+</body>
+</html>
