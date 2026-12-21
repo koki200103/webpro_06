@@ -1,0 +1,21 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>勝利の女神NIKKE キャラクター紹介システム</title>
+</head>
+<body>
+  <h2>キャラクターの詳細</h2>
+  <table>
+    <tr><th>バーストの段階</th><th>属性</th><th>キャラクター名</th></tr>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.burst %></td>
+        <td><%= row.type %></td>
+        <td><a href="/nikke/characters/<%= number %>"><%= row.name %></a></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+  <a href="/nikke/characters/create">追加</a>
+</body>
+</html>
