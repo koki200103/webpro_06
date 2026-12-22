@@ -182,6 +182,29 @@ app.get("/nikke/events/create", (req, res) => {
   res.redirect('/public/nikke_events_new.html');
 });
 
+// Create
+app.post("/nikke/events", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const name = req.body.name;
+  const startdate = req.body.startdate;
+  const enddate = req.body.enddate;
+  const mainstory = req.body.mainstory;
+  const character = req.body.character;
+  const readstatus = req.body.readstatus;
+  const readtime = req.body.readtime;
+  events.push( { name: name, startdate: startdate, enddate: enddate, mainstory: mainstory, character: character, readstatus: readstatus, readtime: readtime } );
+  console.log( events );
+  res.redirect('/nikke/events');
+});
+
+app.get("/nikke/events/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = events[ number ];
+  res.render('nikke_events_detail', {number: number, data: detail} );
+});
+
+
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });

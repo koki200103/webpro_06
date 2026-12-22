@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>イベント名</td><td><%= data.name %></td></tr>
+    <tr><td>イベント開始日</td><td><%= data.startdate %></td></tr>
+    <tr><td>イベント終了日</td><td><%= data.enddate %></td></tr>
+    <tr><td>メインストーリーとの時系列関係</td><td><%= data.mainstory %></td></tr>
+    <tr><td>登場するメインキャラクター</td><td><%= data.character %></td></tr>
+    <tr><td>閲覧状況</td><td><%= data.readstatus %></td></tr>
+    <tr><td>読み終わるのにかかる時間</td><td><%= data.readtime %></td></tr>
+  </table>
+  <a href="/nikke/events/edit/<%= number %>">編集</a>
+  <a href="/nikke/events/delete/<%= number %>">削除</a>
+  <a href="/nikke/events">イベント一覧に戻る</a>
+</body>
+</html>
