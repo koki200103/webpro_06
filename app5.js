@@ -178,6 +178,10 @@ app.get("/nikke/events", (req, res) => {
   res.render('nikke_events', {data: events} );
 });
 
+app.get("/nikke/events/create", (req, res) => {
+  res.redirect('/public/nikke_events_new.html');
+});
+
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });
