@@ -204,6 +204,14 @@ app.get("/nikke/events/:number", (req, res) => {
   res.render('nikke_events_detail', {number: number, data: detail} );
 });
 
+// Edit
+app.get("/nikke/events/edit/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = events[ number ];
+  res.render('nikke_events_edit', {number: number, data: detail} );
+});
+
 
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
