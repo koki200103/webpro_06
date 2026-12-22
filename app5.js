@@ -140,7 +140,37 @@ app.get("/nikke/characters/:number", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   const number = req.params.number;
   const detail = characters[ number ];
-  res.render('keiyo2_detail', {number: number, data: detail} );
+  res.render('nikke_characters_detail', {number: number, data: detail} );
+});
+
+// Edit
+app.get("/nikke/characters/edit/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = characters[ number ];
+  res.render('nikke_characters_edit', {number: number, data: detail} );
+});
+
+// Update
+app.post("/nikke/characters/update/:number", (req, res) => {
+  // 本来は変更する番号が存在するか，各項目が正しいか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  characters[req.params.number].name = req.body.name;
+  characters[req.params.number].troop = req.body.troop;
+  characters[req.params.number].type = req.body.type;
+  characters[req.params.number].weapon = req.body.weapon;
+  characters[req.params.number].burst = req.body.burst;
+  characters[req.params.number].rare = req.body.rare;
+  console.log( characters );
+  res.redirect('/nikke/characters/:number' );
+});
+
+app.get("/nikke/characters/delete/:number", (req, res) => {
+  // 本来は削除の確認ページを表示する
+  // 本来は削除する番号が存在するか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  characters.splice( req.params.number, 1 );
+  res.redirect('/nikke/characters' );
 });
 
 app.get("/keiyo2", (req, res) => {

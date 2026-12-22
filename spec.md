@@ -48,7 +48,7 @@ stateDiagram-v2
 更新処理 | POST | `/nikke/characters/update/:number` | 詳細ページ(`nikke_characters_detail.ejs`)へ移動
 削除処理 | GET | `/nikke/characters/delete/:number` | 一覧へ移動
 
-### 追加・削除・編集後に表示する内容
+### 追加・更新・削除後に表示する内容
  
 - 追加後:一覧ページ．追加したキャラクターは一覧の末尾に表示される．
 - 更新後:詳細ページ．更新した内容がすぐ確認できる．
