@@ -5,14 +5,14 @@
   <title>勝利の女神NIKKE キャラクター紹介システム</title>
 </head>
 <body>
-  <h2>キャラクターの詳細</h2>
+  <h2>キャラクター一覧</h2>
   <table>
-    <tr><th>バーストの段階</th><th>属性</th><th>キャラクター名</th></tr>
+    <tr><th>キャラクター名</th><th>属性</th><th>バーストの段階</th></tr>
       <% let number = 0 %>
       <% for( let row of data ) { %>
-        <tr><td><%= row.burst %></td>
+        <tr><td><a href="/nikke/characters/<%= number %>"><%= row.name %></a></td>
         <td><%= row.type %></td>
-        <td><a href="/nikke/characters/<%= number %>"><%= row.name %></a></td></tr>
+        <td><%= row.burst %></td></tr>
         <% number += 1 %>
       <% } %>
   </table>

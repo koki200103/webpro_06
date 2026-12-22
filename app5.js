@@ -34,13 +34,13 @@ let characters =[
   {name:"ウンファ", troop:"アブソルート", type:"灼熱", weapon:"スナイパーライフル", burst:2, rare:"SSR" },
   {name:"ベスティー", troop:"アブソルート", type:"水冷", weapon:"ロケットランチャー", burst:3, rare:"SSR" },
   {name:"ラプラス", troop:"メティス", type:"鉄鋼", weapon:"マシンガン", burst:3, rare:"SSR" },
-  {name:"マクスウェル", troop:"メティス", type:"鉄鋼", weapon:"マシンガン", brst:3, rare:"SSR" },
+  {name:"マクスウェル", troop:"メティス", type:"鉄鋼", weapon:"マシンガン", burst:3, rare:"SSR" },
   {name:"ドレイク", troop:"メティス", type:"鉄鋼", weapon:"マシンガン", burst:3, rare:"SSR" },
   {name:"マリアン", troop:"シルバーガン", type:"灼熱", weapon:"サブマシンガン", burst:3, rare:"SR" },
 ];
 
 let events =[
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"０章直前", character:"マリアン", time:"４時間"}
+  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"}
 ];
 
 let bgm =[
@@ -162,7 +162,7 @@ app.post("/nikke/characters/update/:number", (req, res) => {
   characters[req.params.number].burst = req.body.burst;
   characters[req.params.number].rare = req.body.rare;
   console.log( characters );
-  res.redirect('/nikke/characters/:number' );
+  res.redirect('/nikke/characters/' + req.params.number );
 });
 
 app.get("/nikke/characters/delete/:number", (req, res) => {
