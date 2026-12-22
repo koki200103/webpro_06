@@ -173,6 +173,11 @@ app.get("/nikke/characters/delete/:number", (req, res) => {
   res.redirect('/nikke/characters' );
 });
 
+app.get("/nikke/events", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  res.render('nikke_events', {data: events} );
+});
+
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });
