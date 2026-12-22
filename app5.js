@@ -212,6 +212,30 @@ app.get("/nikke/events/edit/:number", (req, res) => {
   res.render('nikke_events_edit', {number: number, data: detail} );
 });
 
+// Update
+app.post("/nikke/events/update/:number", (req, res) => {
+  // 本来は変更する番号が存在するか，各項目が正しいか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  events[req.params.number].name = req.body.name;
+  events[req.params.number].startdate = req.body.startdate;
+  events[req.params.number].enddate = req.body.enddate;
+  events[req.params.number].mainstory = req.body.mainstory;
+  events[req.params.number].character = req.body.character;
+  events[req.params.number].readstatus = req.body.readstatus;
+  events[req.params.number].readtime = req.body.readtime;
+  console.log( events );
+  res.redirect('/nikke/events/' + req.params.number );
+});
+
+// Delete
+app.get("/nikke/events/delete/:number", (req, res) => {
+  // 本来は削除の確認ページを表示する
+  // 本来は削除する番号が存在するか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  events.splice( req.params.number, 1 );
+  res.redirect('/nikke/events' );
+});
+
 
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
