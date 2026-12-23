@@ -4,7 +4,7 @@
   "description": "Node.js example server starter project",
   "main": "src/index.js",
   "scripts": {
-    "start": "node app4.js"
+    "start": "node app5.js"
   },
   "dependencies": {
     "aedes": "^2.1.0",
