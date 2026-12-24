@@ -41,13 +41,13 @@ let characters =[
 
 let events =[
   {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
-  {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"}
+  {name:"STAR ANIS", startdate:"2026-4-22", enddate:"2026-5-14", mainstory:"0章前", character:"アニス", readstatus:"未読", readtime:"4時間30分"},
+  {name:"GODDES FALL", startdate:"2026-10-30", enddate:"2026-11-20", mainstory:"42章並列", character:"ナユタ", readstatus:"既読", readtime:"4時間"},
+  {name:"UNBREAKABLE SPHERE", startdate:"2026-4-24", enddate:"2026-5-15", mainstory:"35章後", character:"リトルマーメイド", readstatus:"既読", readtime:"3時間"},
+  {name:"OLD TALES", startdate:"2026-10-31", enddate:"2026-11-21", mainstory:"100年前", character:"オールドテイルズ部隊", readstatus:"既読", readtime:"3時間"},
+  {name:"LAST KINGDOM", startdate:"2026-4-25", enddate:"2026-5-16", mainstory:"26章後", character:"クラウン王国", readstatus:"既読", readtime:"3時間"},
+  {name:"RED ASH", startdate:"2026-11-2", enddate:"2026-11-23", mainstory:"100年前", character:"レッドフード", readstatus:"既読", readtime:"2時間30分"},
+  {name:"OVER ZONE", startdate:"2026-4-27", enddate:"2026-5-18", mainstory:"100年前", character:"ドロシー", readstatus:"既読", readtime:"2時間"}
 ];
 
 let bgm =[
