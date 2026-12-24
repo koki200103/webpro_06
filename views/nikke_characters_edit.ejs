@@ -11,10 +11,36 @@
       <tr><th>項目</th><th>データ</th></tr>
       <tr><td>キャラクター名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
       <tr><td>所属部隊</td><td><input type="text" name="troop" value="<%= data.troop %>"></td></tr>
-      <tr><td>属性</td><td><input type="text" name="type" value="<%= data.type %>"></td></tr>
+      <tr><td>属性</td><td>
+        <input type="radio" name="type" id="type1" value="灼熱" <% if ( data.type === "灼熱" ) { %>checked<% } %> required>
+        <label for="type1">灼熱</label>
+        <input type="radio" name="type" id="type2" value="水冷" <% if ( data.type === "水冷" ) { %>checked<% } %>>
+        <label for="type2">水冷</label>
+        <input type="radio" name="type" id="type3" value="電撃" <% if ( data.type === "電撃" ) { %>checked<% } %>>
+        <label for="type3">電撃</label>
+        <input type="radio" name="type" id="type4" value="鉄甲" <% if ( data.type === "鉄甲" ) { %>checked<% } %>>
+        <label for="type4">鉄甲</label>
+        <input type="radio" name="type" id="type5" value="風圧" <% if ( data.type === "風圧" ) { %>checked<% } %>>
+        <label for="type5">風圧</label>
+      </td></tr>
       <tr><td>使用武器</td><td><input type="text" name="weapon" value="<%= data.weapon %>"></td></tr>
-      <tr><td>バーストの段階</td><td><input type="text" name="burst" value="<%= data.burst %>"></td></tr>
-      <tr><td>レア度</td><td><input type="text" name="rare" value="<%= data.rare %>"></td></tr>
+      <tr><td>バーストの段階</td><td>
+        <input type="radio" name="burst" id="burst1" value="1" <% if ( data.burst === 1 ) { %>checked<% } %> required>
+        <label for="burst1">1</label>
+        <input type="radio" name="burst" id="burst2" value="2" <% if ( data.burst === 2 ) { %>checked<% } %>>
+        <label for="burst2">2</label>
+        <input type="radio" name="burst" id="burst3" value="3" <% if ( data.burst === 3 ) { %>checked<% } %>>
+        <label for="burst3">3</label>
+        <input type="radio" name="burst" id="burst4" value="4" <% if ( data.burst === 4 ) { %>checked<% } %>>
+        <label for="burst4">4</label>
+      </td></tr>
+      <tr><td>レア度</td><td>
+        <input type="radio" name="rare" id="rare1" value="R" <% if ( data.rare === "R" ) { %>checked<% } %> required>
+        <label for="rare1">R</label>
+        <input type="radio" name="rare" id="rare2" value="SR" <% if ( data.rare === "SR" ) { %>checked<% } %>>
+        <label for="rare2">SR</label>
+        <input type="radio" name="rare" id="rare3" value="SSR" <% if ( data.rare === "SSR" ) { %>checked<% } %>>
+        <label for="rare3">SSR</label>
     </table>
     <input type="submit" value="登録">
   </form>

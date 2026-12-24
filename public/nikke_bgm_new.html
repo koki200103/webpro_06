@@ -13,8 +13,11 @@
         <input type="text" id="scene" name="scene" required><br>
         <label for="composer">作編曲者:</label>
         <input type="text" id="composer" name="composer" required><br>
-        <label for="vocal">歌の有無(あり/なし):</label>
-        <input type="text" id="vocal" name="vocal" required><br>
+        <label for="vocal">歌詞の有無:</label>
+            <input type="radio" name="vocal" id="vocal1" value="あり" required>
+            <label for="vocal1">あり</label>
+            <input type="radio" name="vocal" id="vocal2" value="なし" >
+            <label for="vocal2">なし</label><br>
         <label for="addeddate">実装された時期:</label>
         <input type="month" id="addeddate" name="addeddate" required><br>
         <input type="submit" value="登録">

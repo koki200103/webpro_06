@@ -14,7 +14,13 @@
       <tr><td>イベント終了日</td><td><input type="date" name="enddate" value="<%= data.enddate %>" required></td></tr>
       <tr><td>メインストーリーとの時系列関係</td><td><input type="text" name="mainstory" value="<%= data.mainstory %>" required></td></tr>
       <tr><td>登場するメインキャラクター</td><td><input type="text" name="character" value="<%= data.character %>" required></td></tr>
-      <tr><td>閲覧状況</td><td><input type="text" name="readstatus" value="<%= data.readstatus %>" required></td></tr>
+      <tr><td>閲覧状況</td><td>
+        <input type="radio" name="readstatus" id="readstatus1" value="未読" <% if ( data.readstatus === "未読" ) { %>checked<% } %> required>
+        <label for="readstatus1">未読</label>
+        <input type="radio" name="readstatus" id="readstatus2" value="閲覧中" <% if ( data.readstatus === "閲覧中" ) { %>checked<% } %>>
+        <label for="readstatus2">閲覧中</label>
+        <input type="radio" name="readstatus" id="readstatus3" value="既読" <% if ( data.readstatus === "既読" ) { %>checked<% } %>>
+        <label for="readstatus3">既読</label>
       <tr><td>読み終わるのにかかる時間</td><td><input type="text" name="readtime" value="<%= data.readtime %>"></td></tr>
     </table>
     <input type="submit" value="更新">
