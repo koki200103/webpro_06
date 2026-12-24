@@ -36,22 +36,29 @@ let characters =[
   {name:"ラプラス", troop:"メティス", type:"鉄甲", weapon:"ロケットランチャー", burst:3, rare:"SSR" },
   {name:"マクスウェル", troop:"メティス", type:"鉄甲", weapon:"スナイパーライフル", burst:3, rare:"SSR" },
   {name:"ドレイク", troop:"メティス", type:"灼熱", weapon:"ショットガン", burst:3, rare:"SSR" },
-  {name:"マリアン", troop:"シルバーガン", type:"灼熱", weapon:"サブマシンガン", burst:3, rare:"SR" }
+  {name:"マリアン", troop:"シルバーガン", type:"水冷", weapon:"サブマシンガン", burst:1, rare:"SR" }
 ];
 
 let events =[
   {name:"MARIA-n", startdate:"2026-10-29", enddate:"2026-11-19", mainstory:"0章直前", character:"マリアン", readstatus:"既読", readtime:"4時間"},
   {name:"STAR ANIS", startdate:"2026-4-22", enddate:"2026-5-14", mainstory:"0章前", character:"アニス", readstatus:"未読", readtime:"4時間30分"},
-  {name:"GODDES FALL", startdate:"2026-10-30", enddate:"2026-11-20", mainstory:"42章並列", character:"ナユタ", readstatus:"既読", readtime:"4時間"},
-  {name:"UNBREAKABLE SPHERE", startdate:"2026-4-24", enddate:"2026-5-15", mainstory:"35章後", character:"リトルマーメイド", readstatus:"既読", readtime:"3時間"},
-  {name:"OLD TALES", startdate:"2026-10-31", enddate:"2026-11-21", mainstory:"100年前", character:"オールドテイルズ部隊", readstatus:"既読", readtime:"3時間"},
-  {name:"LAST KINGDOM", startdate:"2026-4-25", enddate:"2026-5-16", mainstory:"26章後", character:"クラウン王国", readstatus:"既読", readtime:"3時間"},
-  {name:"RED ASH", startdate:"2026-11-2", enddate:"2026-11-23", mainstory:"100年前", character:"レッドフード", readstatus:"既読", readtime:"2時間30分"},
-  {name:"OVER ZONE", startdate:"2026-4-27", enddate:"2026-5-18", mainstory:"100年前", character:"ドロシー", readstatus:"既読", readtime:"2時間"}
+  {name:"GODDES FALL", startdate:"2025-10-30", enddate:"2025-11-20", mainstory:"42章並列", character:"ナユタ", readstatus:"既読", readtime:"4時間"},
+  {name:"UNBREAKABLE SPHERE", startdate:"2025-4-24", enddate:"2025-5-15", mainstory:"35章後", character:"リトルマーメイド", readstatus:"既読", readtime:"3時間"},
+  {name:"OLD TALES", startdate:"2024-10-31", enddate:"2024-11-21", mainstory:"100年前", character:"オールドテイルズ部隊", readstatus:"既読", readtime:"3時間"},
+  {name:"LAST KINGDOM", startdate:"2024-4-25", enddate:"2024-5-16", mainstory:"26章後", character:"クラウン王国", readstatus:"既読", readtime:"3時間"},
+  {name:"RED ASH", startdate:"2023-11-2", enddate:"2023-11-23", mainstory:"100年前", character:"レッドフード", readstatus:"既読", readtime:"2時間30分"},
+  {name:"OVER ZONE", startdate:"2023-4-27", enddate:"2023-5-18", mainstory:"100年前", character:"ドロシー", readstatus:"既読", readtime:"2時間"}
 ];
 
 let bgm =[
   { name:"Call my name, Again", scene:"限定イベント「MARIA-n」中", composer:"Cosmograph", vocal:"あり", addeddate:"2026-11" },
+  { name:"Hurricanes", scene:"限定イベント「GODDES FALL」中", composer:"Cosmograph", vocal:"あり", addeddate:"2025-10" },
+  { name:"Unbreakable Sphere", scene:"限定イベント「UNBREAKABLE SPHERE」中", composer:"Cosmograph", vocal:"あり", addeddate:"2025-5" },
+  { name:"Unbreakable", scene:"限定イベント「OLD RALES」中", composer:"Cosmograph", vocal:"あり", addeddate:"2024-11" },
+  { name:"The Clarion Call", scene:"限定イベント「LAST KINGDOM」中", composer:"Cosmograph", vocal:"あり", addeddate:"2024-4" },
+  { name:"THE REDHOOD", scene:"限定イベント「RED ASH」中", composer:"Cosmograph", vocal:"あり", addeddate:"2023-11" },
+  { name:"SARELLITES", scene:"限定イベント「OVER ZONE」中", composer:"NieN", vocal:"あり", addeddate:"2023-4" },
+  { name:"afterglow", scene:"ボス「ミラーコンテナ」戦中", composer:"NieN", vocal:"なし", addeddate:"2024-7" },
 ];
 
 app.get("/keiyo", (req, res) => {
