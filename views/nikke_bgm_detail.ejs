@@ -1,0 +1,21 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>曲名</td><td><%= data.name %></td></tr>
+    <tr><td>流れる場面</td><td><%= data.scene %></td></tr>
+    <tr><td>作編曲者</td><td><%= data.composer %></td></tr>
+    <tr><td>歌の有無</td><td><%= data.vocal %></td></tr>
+    <tr><td>実装された時期</td><td><%= data.addeddate %></td></tr>
+  </table>
+  <a href="/nikke/bgm/edit/<%= number %>">編集</a>
+  <a href="/nikke/bgm/delete/<%= number %>">削除</a>
+  <a href="/nikke/bgm">BGM一覧に戻る</a>
+</body>
+</html>
