@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/nikke/bgm/update/<%= number %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>曲名</td><td><input type="text" name="name" value="<%= data.name %>" required></td></tr>
+      <tr><td>流れる場面</td><td><input type="text" name="scene" value="<%= data.scene %>" required></td></tr>
+      <tr><td>作編曲者</td><td><input type="text" name="composer" value="<%= data.composer %>" required></td></tr>
+      <tr><td>歌の有無(あり/なし)</td><td><input type="text" name="vocal" value="<%= data.vocal %>" required></td></tr>
+      <tr><td>実装された時期</td><td><input type="month" name="addeddate" value="<%= data.addeddate %>" required></td></tr>
+    </table>
+    <input type="submit" value="更新">
+  </form>
+  <a href="/nikke/bgm/<%= number %>">詳細に戻る</a>
+  <a href="/nikke/bgm">BGM一覧に戻る</a>
+</body>
+</html>

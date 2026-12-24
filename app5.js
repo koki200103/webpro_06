@@ -252,6 +252,33 @@ app.get("/nikke/bgm/create", (req, res) => {
   res.redirect('/public/nikke_bgm_new.html');
 });
 
+// Create
+app.post("/nikke/bgm", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const name = req.body.name;
+  const scene = req.body.scene;
+  const composer = req.body.composer;
+  const vocal = req.body.vocal;
+  const addeddate = req.body.addeddate;
+  bgm.push( { name: name, scene: scene, composer: composer, vocal: vocal, addeddate: addeddate } );
+  console.log( bgm );
+  res.redirect('/nikke/bgm');
+});
+
+app.get("/nikke/bgm/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = bgm[ number ];
+  res.render('nikke_bgm_detail', {number: number, data: detail} );
+});
+
+// Edit
+app.get("/nikke/bgm/edit/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number;
+  const detail = bgm[ number ];
+  res.render('nikke_bgm_edit', {number: number, data: detail} );
+});
 
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
