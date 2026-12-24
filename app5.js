@@ -280,6 +280,28 @@ app.get("/nikke/bgm/edit/:number", (req, res) => {
   res.render('nikke_bgm_edit', {number: number, data: detail} );
 });
 
+// Update
+app.post("/nikke/bgm/update/:number", (req, res) => {
+  // 本来は変更する番号が存在するか，各項目が正しいか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  bgm[req.params.number].name = req.body.name;
+  bgm[req.params.number].scene = req.body.scene;
+  bgm[req.params.number].composer = req.body.composer;
+  bgm[req.params.number].vocal = req.body.vocal;
+  bgm[req.params.number].addeddate = req.body.addeddate;
+  console.log( bgm );
+  res.redirect('/nikke/bgm/' + req.params.number );
+});
+
+// Delete
+app.get("/nikke/bgm/delete/:number", (req, res) => {
+  // 本来は削除の確認ページを表示する
+  // 本来は削除する番号が存在するか厳重にチェックする
+  // 本来ならここにDBとのやり取りが入る
+  bgm.splice( req.params.number, 1 );
+  res.redirect('/nikke/bgm' );
+});
+
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });
