@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <h2>BGMの新規登録</h2>
+    <form action="/nikke/bgm" method="POST">
+        <label for="name">曲名:</label>
+        <input type="text" id="name" name="name" required><br>
+        <label for="scene">流れる場面:</label>
+        <input type="text" id="scene" name="scene" required><br>
+        <label for="composer">作編曲者:</label>
+        <input type="text" id="composer" name="composer" required><br>
+        <label for="vocal">歌の有無(あり/なし):</label>
+        <input type="text" id="vocal" name="vocal" required><br>
+        <label for="addeddate">実装された時期:</label>
+        <input type="month" id="addeddate" name="addeddate" required><br>
+        <input type="submit" value="登録">
+    </form>
+</body>
+</html>

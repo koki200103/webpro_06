@@ -248,6 +248,10 @@ app.get("/nikke/bgm", (req, res) => {
   res.render('nikke_bgm', {data: bgm} );
 });
 
+app.get("/nikke/bgm/create", (req, res) => {
+  res.redirect('/public/nikke_bgm_new.html');
+});
+
 
 app.get("/keiyo2", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
