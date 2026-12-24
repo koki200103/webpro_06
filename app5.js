@@ -27,16 +27,16 @@ let station2 = [
 ];
 
 let characters =[
-  {name:"ラピ", troop:"カウンターズ", type:"灼熱", weapon:"アサルトライフル", burst:3, rare:"SR" },
-  {name:"アニス", troop:"カウンターズ", type:"鉄甲", weapon:"ロケットランチャー", burst:2, rare:"SR" },
-  {name:"ネオン", troop:"カウンターズ", type:"灼熱", weapon:"ショットガン", burst:1, rare:"SR" },
-  {name:"エマ", troop:"アブソルート", type:"灼熱", weapon:"マシンガン", burst:1, rare:"SSR" },
-  {name:"ウンファ", troop:"アブソルート", type:"灼熱", weapon:"スナイパーライフル", burst:2, rare:"SSR" },
-  {name:"ベスティー", troop:"アブソルート", type:"水冷", weapon:"ロケットランチャー", burst:3, rare:"SSR" },
-  {name:"ラプラス", troop:"メティス", type:"鉄甲", weapon:"ロケットランチャー", burst:3, rare:"SSR" },
-  {name:"マクスウェル", troop:"メティス", type:"鉄甲", weapon:"スナイパーライフル", burst:3, rare:"SSR" },
-  {name:"ドレイク", troop:"メティス", type:"灼熱", weapon:"ショットガン", burst:3, rare:"SSR" },
-  {name:"マリアン", troop:"シルバーガン", type:"水冷", weapon:"サブマシンガン", burst:1, rare:"SR" }
+  {name:"ラピ", troop:"カウンターズ", type:"灼熱", weapon:"アサルトライフル", burst:"3", rare:"SR" },
+  {name:"アニス", troop:"カウンターズ", type:"鉄甲", weapon:"ロケットランチャー", burst:"2", rare:"SR" },
+  {name:"ネオン", troop:"カウンターズ", type:"灼熱", weapon:"ショットガン", burst:"1", rare:"SR" },
+  {name:"エマ", troop:"アブソルート", type:"灼熱", weapon:"マシンガン", burst:"1", rare:"SSR" },
+  {name:"ウンファ", troop:"アブソルート", type:"灼熱", weapon:"スナイパーライフル", burst:"2", rare:"SSR" },
+  {name:"ベスティー", troop:"アブソルート", type:"水冷", weapon:"ロケットランチャー", burst:"3", rare:"SSR" },
+  {name:"ラプラス", troop:"メティス", type:"鉄甲", weapon:"ロケットランチャー", burst:"3", rare:"SSR" },
+  {name:"マクスウェル", troop:"メティス", type:"鉄甲", weapon:"スナイパーライフル", burst:"3", rare:"SSR" },
+  {name:"ドレイク", troop:"メティス", type:"灼熱", weapon:"ショットガン", burst:"3", rare:"SSR" },
+  {name:"マリアン", troop:"シルバーガン", type:"水冷", weapon:"サブマシンガン", burst:"1", rare:"SR" }
 ];
 
 let events =[

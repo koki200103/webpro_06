@@ -25,13 +25,13 @@
       </td></tr>
       <tr><td>使用武器</td><td><input type="text" name="weapon" value="<%= data.weapon %>"></td></tr>
       <tr><td>バーストの段階</td><td>
-        <input type="radio" name="burst" id="burst1" value="1" <% if ( data.burst === 1 ) { %>checked<% } %> required>
+        <input type="radio" name="burst" id="burst1" value="1" <% if ( data.burst === "1" ) { %>checked<% } %> required>
         <label for="burst1">1</label>
-        <input type="radio" name="burst" id="burst2" value="2" <% if ( data.burst === 2 ) { %>checked<% } %>>
+        <input type="radio" name="burst" id="burst2" value="2" <% if ( data.burst === "2" ) { %>checked<% } %>>
         <label for="burst2">2</label>
-        <input type="radio" name="burst" id="burst3" value="3" <% if ( data.burst === 3 ) { %>checked<% } %>>
+        <input type="radio" name="burst" id="burst3" value="3" <% if ( data.burst === "3" ) { %>checked<% } %>>
         <label for="burst3">3</label>
-        <input type="radio" name="burst" id="burst4" value="4" <% if ( data.burst === 4 ) { %>checked<% } %>>
+        <input type="radio" name="burst" id="burst4" value="4" <% if ( data.burst === "4" ) { %>checked<% } %>>
         <label for="burst4">4</label>
       </td></tr>
       <tr><td>レア度</td><td>
