@@ -46,12 +46,12 @@ stateDiagram-v2
  
 機能 | メソッド | リソース名 | 処理後に表示するもの
 -|-|-|-
-一覧表示 | GET | `/nikke/events` | 一覧ページ(`nikke_events.ejs`)
-新規登録フォーム | GET | `/nikke/events/create` | 登録フォーム(`public/nikke_events_new.html`)へ移動
+一覧表示 | GET | `/nikke/events` | 一覧ページ([nikke_events.ejs](views/nikke_events.ejs))
+新規登録フォーム | GET | `/nikke/events/create` | 登録フォーム([public/nikke_events_new.html](public/nikke_events_new.html))へ移動
 新規登録処理 | POST | `/nikke/events` | 一覧へ移動
-詳細表示 | GET | `/nikke/events/:number` | 詳細ページ(`nikke_events_detail.ejs`)
-編集フォーム | GET | `/nikke/events/edit/:number` | 編集ページ(`nikke_events_edit.ejs`)
-更新処理 | POST | `/nikke/events/update/:number` | 詳細ページ(`nikke_events_detail.ejs`)へ移動
+詳細表示 | GET | `/nikke/events/:number` | 詳細ページ([nikke_events_detail.ejs](views/nikke_events_detail.ejs))
+編集フォーム | GET | `/nikke/events/edit/:number` | 編集ページ([nikke_events_edit.ejs](views/nikke_events_edit.ejs))
+更新処理 | POST | `/nikke/events/update/:number` | 詳細ページ([nikke_events_detail.ejs](views/nikke_events_detail.ejs))へ移動
 削除処理 | GET | `/nikke/events/delete/:number` | 一覧へ移動
 
 ### 追加・更新・削除後に表示する内容
@@ -99,3 +99,7 @@ stateDiagram-v2
 - 入力:パスパラメータ `number`
 - 処理:`events.splice(number, 1)` で配列から取り除く
 - 出力:`/nikke/events`(一覧)へリダイレクトする
+
+## ソースコード
+
+- GitHubのリポジトリ:https://github.com/koki200103/webpro_06

@@ -44,12 +44,12 @@ stateDiagram-v2
  
 機能 | メソッド | リソース名 | 処理後に表示するもの
 -|-|-|-
-一覧表示 | GET | `/nikke/bgm` | 一覧ページ(`nikke_bgm.ejs`)
-新規登録フォーム | GET | `/nikke/bgm/create` | 登録フォーム(`public/nikke_bgm_new.html`)へ移動
+一覧表示 | GET | `/nikke/bgm` | 一覧ページ([nikke_bgm.ejs](views/nikke_bgm.ejs))
+新規登録フォーム | GET | `/nikke/bgm/create` | 登録フォーム([public/nikke_bgm_new.html](public/nikke_bgm_new.html))へ移動
 新規登録処理 | POST | `/nikke/bgm` | 一覧へ移動
-詳細表示 | GET | `/nikke/bgm/:number` | 詳細ページ(`nikke_bgm_detail.ejs`)
-編集フォーム | GET | `/nikke/bgm/edit/:number` | 編集ページ(`nikke_bgm_edit.ejs`)
-更新処理 | POST | `/nikke/bgm/update/:number` | 詳細ページ(`nikke_bgm_detail.ejs`)へ移動
+詳細表示 | GET | `/nikke/bgm/:number` | 詳細ページ([nikke_bgm_detail.ejs](views/nikke_bgm_detail.ejs))
+編集フォーム | GET | `/nikke/bgm/edit/:number` | 編集ページ([nikke_bgm_edit.ejs](views/nikke_bgm_edit.ejs))
+更新処理 | POST | `/nikke/bgm/update/:number` | 詳細ページ([nikke_bgm_detail.ejs](views/nikke_bgm_detail.ejs))へ移動
 削除処理 | GET | `/nikke/bgm/delete/:number` | 一覧へ移動
 
 ### 追加・更新・削除後に表示する内容
@@ -97,3 +97,7 @@ stateDiagram-v2
 - 入力:パスパラメータ `number`
 - 処理:`bgm.splice(number, 1)` で配列から取り除く
 - 出力:`/nikke/bgm`(一覧)へリダイレクトする
+
+## ソースコード
+
+- GitHubのリポジトリ:https://github.com/koki200103/webpro_06
