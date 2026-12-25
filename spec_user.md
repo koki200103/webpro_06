@@ -18,7 +18,7 @@ NIKKE に登場するキャラクターの情報を，Webページで見たり�
 2. 管理者から伝えられたアドレスを入力して開く．アドレスの最後は `/nikke/characters` となっている．
 3. 次のような，キャラクターの一覧画面が最初に表示される．
 
-![起動画面(キャラクターの一覧)](images/characters_list.png)
+<img src="images/characters_list.png" width="50%">
 
 一覧画面が表示されれば，使い始められる．
 
@@ -33,7 +33,7 @@ NIKKE に登場するキャラクターの情報を，Webページで見たり�
 
 一覧画面でキャラクター名をクリックすると，詳細画面が開く．
 
-![詳細画面](images/characters_detail.png)
+<img src="images/characters_detail.png" width="50%">
 
 1人のキャラクターについて，次の情報が表示される．
 
@@ -59,12 +59,12 @@ NIKKE に登場するキャラクターの情報を，Webページで見たり�
 1. 一覧画面の「追加」をクリックする．
 2. 登録画面が開くので，各項目を入力し，選択する項目を選ぶ．
 
-   ![登録画面](images/characters_new.png)
+   <img src="images/characters_new.png" width="50%">
 
 3. 「登録」ボタンを押す．
 4. 一覧画面に戻り，登録したキャラクターが，一覧の最後に追加されている．
 
-   ![追加後の一覧画面](images/characters_list_added.png)
+   <img src="images/characters_list_added.png" width="50%">
 
 ### 入力・選択する内容
 
@@ -87,7 +87,7 @@ NIKKE に登場するキャラクターの情報を，Webページで見たり�
 2. 「削除」をクリックする．
 3. 一覧画面に戻り，そのキャラクターが一覧から消えている．
 
-![削除後の一覧画面](images/characters_list_deleted.png)
+<img src="images/characters_list_deleted.png" width="50%">
 
 削除の前に，確認の画面は出ない．削除したキャラクターは，元に戻せない．
 
@@ -99,7 +99,7 @@ NIKKE に登場するキャラクターの情報を，Webページで見たり�
 2. 「編集」をクリックする．
 3. 編集画面が開くので，直したい項目を書き換える．選ぶ項目(属性，バーストの段階，レア度)は，現在の値が選ばれているので，変えたいときだけ選び直す．
 
-   ![編集画面](images/characters_edit.png)
+    <img src="images/characters_edit.png" width="50%">
 
 4. 「更新」ボタンを押す．
 5. 詳細画面に戻り，直した内容が表示されている．
