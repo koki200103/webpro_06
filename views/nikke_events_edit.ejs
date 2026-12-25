@@ -21,7 +21,7 @@
         <label for="readstatus2">閲覧中</label>
         <input type="radio" name="readstatus" id="readstatus3" value="既読" <% if ( data.readstatus === "既読" ) { %>checked<% } %>>
         <label for="readstatus3">既読</label>
-      <tr><td>読み終わるのにかかる時間</td><td><input type="text" name="readtime" value="<%= data.readtime %>"></td></tr>
+      <tr><td>読み終わるのにかかる時間</td><td><input type="text" name="readtime" value="<%= data.readtime %>" required></td></tr>
     </table>
     <input type="submit" value="更新">
   </form>

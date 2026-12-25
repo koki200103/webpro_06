@@ -9,8 +9,8 @@
   <form action="/nikke/characters/update/<%= number %>" method="POST">
     <table>
       <tr><th>項目</th><th>データ</th></tr>
-      <tr><td>キャラクター名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
-      <tr><td>所属部隊</td><td><input type="text" name="troop" value="<%= data.troop %>"></td></tr>
+      <tr><td>キャラクター名</td><td><input type="text" name="name" value="<%= data.name %>" required></td></tr>
+      <tr><td>所属部隊</td><td><input type="text" name="troop" value="<%= data.troop %>" required></td></tr>
       <tr><td>属性</td><td>
         <input type="radio" name="type" id="type1" value="灼熱" <% if ( data.type === "灼熱" ) { %>checked<% } %> required>
         <label for="type1">灼熱</label>
@@ -23,7 +23,7 @@
         <input type="radio" name="type" id="type5" value="風圧" <% if ( data.type === "風圧" ) { %>checked<% } %>>
         <label for="type5">風圧</label>
       </td></tr>
-      <tr><td>使用武器</td><td><input type="text" name="weapon" value="<%= data.weapon %>"></td></tr>
+      <tr><td>使用武器</td><td><input type="text" name="weapon" value="<%= data.weapon %>" required></td></tr>
       <tr><td>バーストの段階</td><td>
         <input type="radio" name="burst" id="burst1" value="1" <% if ( data.burst === "1" ) { %>checked<% } %> required>
         <label for="burst1">1</label>
@@ -41,8 +41,9 @@
         <label for="rare2">SR</label>
         <input type="radio" name="rare" id="rare3" value="SSR" <% if ( data.rare === "SSR" ) { %>checked<% } %>>
         <label for="rare3">SSR</label>
+      </td></tr>
     </table>
-    <input type="submit" value="登録">
+    <input type="submit" value="更新">
   </form>
   <a href="/nikke/characters/">キャラクター一覧に戻る</a>
 </body>
