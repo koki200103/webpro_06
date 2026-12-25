@@ -107,3 +107,11 @@ stateDiagram-v2
 - 登録フォーム([nikke_characters_new.html](public/nikke_characters_new.html))
 - 詳細ページ([nikke_characters_detail.ejs](views/nikke_characters_detail.ejs))
 - 編集ページ([nikke_characters_edit.ejs](views/nikke_characters_edit.ejs))
+
+## 関連仕様書
+
+- 利用者向け（キャラクター）：[NIKKE キャラクター紹介システム 利用者向け仕様書](spec_user.md)
+- 管理者向け：[NIKKE 関連3システム 管理者向け仕様書](spec_admin.md)
+- 開発者向け（他システム）：
+  - [NIKKE BGM一覧システム 開発者向け仕様書](spec_bgm.md)
+  - [NIKKE 限定イベントストーリー管理システム 開発者向け仕様書](spec_events.md)
