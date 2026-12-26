@@ -102,7 +102,7 @@ stateDiagram-v2
 ## ソースコード
 
 - GitHubのリポジトリ:https://github.com/koki200103/webpro_06
-- サーバー本体([app5.js](app5.js))
+- サーバ本体([app5.js](app5.js))
 - 一覧ページ([nikke_characters.ejs](views/nikke_characters.ejs))
 - 登録フォーム([nikke_characters_new.html](public/nikke_characters_new.html))
 - 詳細ページ([nikke_characters_detail.ejs](views/nikke_characters_detail.ejs))

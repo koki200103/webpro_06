@@ -101,7 +101,7 @@ stateDiagram-v2
 ## ソースコード
 
 - GitHubのリポジトリ:https://github.com/koki200103/webpro_06
-- サーバー本体([app5.js](app5.js))
+- サーバ本体([app5.js](app5.js))
 - 一覧ページ([nikke_bgm.ejs](views/nikke_bgm.ejs))
 - 登録フォーム([nikke_bgm_new.html](public/nikke_bgm_new.html))
 - 詳細ページ([nikke_bgm_detail.ejs](views/nikke_bgm_detail.ejs))
